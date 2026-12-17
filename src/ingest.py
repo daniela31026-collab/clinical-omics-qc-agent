@@ -69,6 +69,6 @@ if __name__ == "__main__":
     sample_df, assay_df, maf_df, files = load_mtbls_study(raw_dir)
     summary = summarize_ingestion(sample_df, assay_df, maf_df)
 
-    print("== MTBLS1 Ingestion Summary ===")
+    print("=== MTBLS1 Ingestion Summary ===")
     for k, v in summary.items():
         print(f" {k}: {v}")
